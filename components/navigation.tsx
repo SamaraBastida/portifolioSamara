@@ -1,6 +1,6 @@
-"use client";
+'use client';
 
-import type { Dispatch, SetStateAction } from "react";
+import type { Dispatch, SetStateAction } from 'react';
 
 interface NavigationProps {
   activeSection: string;
@@ -12,10 +12,10 @@ export default function Navigation({
   setActiveSection,
 }: NavigationProps) {
   const navItems = [
-    { id: "home", label: "Home" },
-    { id: "notes", label: "Anotações" },
-    { id: "exercises", label: "Exercícios" },
-    { id: "about", label: "Sobre" },
+    { id: 'home', label: 'Home' },
+    { id: 'notes', label: 'Anotações' },
+    { id: 'exercises', label: 'Exercícios' },
+    { id: 'about', label: 'Sobre' },
   ];
 
   return (
@@ -26,14 +26,14 @@ export default function Navigation({
             Portfolio
           </div>
           <div className="flex gap-8">
-            {navItems.map((item) => (
+            {navItems.map(item => (
               <button
                 key={item.id}
                 onClick={() => setActiveSection(item.id)}
                 className={`text-sm font-medium transition-colors ${
                   activeSection === item.id
-                    ? "text-primary"
-                    : "text-muted-foreground hover:text-foreground"
+                    ? 'text-primary'
+                    : 'text-muted-foreground hover:text-foreground'
                 }`}
               >
                 {item.label}
