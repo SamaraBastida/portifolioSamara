@@ -65,7 +65,7 @@ export default function Hero({ setActiveSection }: Readonly<HeroProps>) {
       "
             >
               <img
-                src="/sam.jpg"
+                src="/sam.jpeg"
                 alt="Foto de perfil"
                 className="w-full h-full object-cover"
               />
